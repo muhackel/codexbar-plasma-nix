@@ -2,9 +2,9 @@
   "codexbar-cli": {
     "owner": "steipete",
     "repo": "CodexBar",
-    "version": "0.88.2",
-    "asset": "CodexBarCLI-v0.88.2-linux-x86_64.tar.gz",
-    "hash": "sha256-m2OvDdNRC/oCXK5ZTEWm4R4kv2B0e+3HN+4bpbdclNA="
+    "version": "0.88.3",
+    "asset": "CodexBarCLI-v0.88.3-linux-x86_64.tar.gz",
+    "hash": "sha256-IF5wq3fVcJq4j+ntEgvC8pSNuwZRzBjN4RNwT/dShWw="
   },
   "codexbar-plasma": {
     "owner": "Lucenx9",
